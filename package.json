@@ -1,0 +1,36 @@
+{
+  "bin": {
+    "cmc-agent-toolkit": "dist/src/index.js"
+  },
+  "dependencies": {
+    "@adhais23/agenttools": "^0.1.0",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "description": "CMC Agent Toolkit \u2014 MCP server + CLI demo agent over live CoinMarketCap data. Built for the Build with CMC: API Hackathon, Round 2.",
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "license": "MIT",
+  "name": "@adhais23/cmc-agent-toolkit",
+  "scripts": {
+    "build": "tsc",
+    "demo": "node dist/src/demo-agent.js",
+    "dev": "tsx src/index.ts",
+    "smoke": "npm run build && node dist/scripts/smoke.js",
+    "start": "node dist/src/index.js",
+    "test": "npm run build && node --test dist/test/*.test.js"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
